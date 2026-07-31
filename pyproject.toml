@@ -4,3 +4,5 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "log-anomaly"
+version = "0.1.0"
+description = "Unsupervised anomaly detection over log templates, and an honest look at whether it earns its keep"
