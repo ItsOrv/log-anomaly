@@ -20,3 +20,4 @@ dev = ["pytest>=7.4"]
 
 [project.scripts]
 loganomaly = "loganomaly.cli:main"
+
