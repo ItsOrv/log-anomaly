@@ -5,3 +5,5 @@ same event. Counting them separately means every new IP looks like something
 new, which is the fastest way to a detector that fires constantly.
 
 Masking is also what makes the output shareable. The first line of the journal
+this was built against contained a bot token inside a URL; templates keep the
+shape of the line and drop the value.
