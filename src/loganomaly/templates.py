@@ -14,3 +14,5 @@ import re
 from collections import Counter
 from dataclasses import dataclass
 
+# Order matters: the specific patterns have to win before the general ones.
+MASKS: tuple[tuple[re.Pattern, str], ...] = (
