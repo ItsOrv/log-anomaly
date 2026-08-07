@@ -16,3 +16,5 @@ from dataclasses import dataclass
 
 # Order matters: the specific patterns have to win before the general ones.
 MASKS: tuple[tuple[re.Pattern, str], ...] = (
+    (re.compile(r"\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}\b"), "<EMAIL>"),
+    (re.compile(r"\bbot\d{6,}:[A-Za-z0-9_-]{30,}\b"), "<TOKEN>"),
