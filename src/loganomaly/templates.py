@@ -19,3 +19,5 @@ MASKS: tuple[tuple[re.Pattern, str], ...] = (
     (re.compile(r"\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}\b"), "<EMAIL>"),
     (re.compile(r"\bbot\d{6,}:[A-Za-z0-9_-]{30,}\b"), "<TOKEN>"),
     (re.compile(r"\b[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}\b"), "<UUID>"),
+    (re.compile(r"https?://\S+"), "<URL>"),
+    (re.compile(r"\b(?:[0-9]{1,3}\.){3}[0-9]{1,3}(?::\d+)?\b"), "<IP>"),
