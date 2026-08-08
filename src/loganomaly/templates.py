@@ -27,3 +27,4 @@ MASKS: tuple[tuple[re.Pattern, str], ...] = (
     (re.compile(r"(?<![\w.])/[\w./-]{3,}"), "<PATH>"),
     (re.compile(r"\b0x[0-9a-fA-F]+\b"), "<HEX>"),
     (re.compile(r"\b[0-9a-fA-F]{16,}\b"), "<HASH>"),
+    # No trailing \b: durations and sizes are glued to their unit, so
