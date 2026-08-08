@@ -24,3 +24,4 @@ MASKS: tuple[tuple[re.Pattern, str], ...] = (
     (re.compile(r"\b[0-9a-fA-F]{2}(?::[0-9a-fA-F]{2}){5}\b"), "<MAC>"),
     (re.compile(r"\b\d{4}-\d{2}-\d{2}[ T]\d{2}:\d{2}:\d{2}(?:[.,]\d+)?\b"), "<TS>"),
     (re.compile(r"\b\d{2}:\d{2}:\d{2}\b"), "<TIME>"),
+    (re.compile(r"(?<![\w.])/[\w./-]{3,}"), "<PATH>"),
