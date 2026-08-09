@@ -31,3 +31,5 @@ MASKS: tuple[tuple[re.Pattern, str], ...] = (
     # "12ms" and "900ms" have to collapse to the same template too.
     (re.compile(r"(?<![\w.])\d+(?:\.\d+)?"), "<NUM>"),
 )
+
+# journalctl -o cat still leaves a leading level marker on some units.
