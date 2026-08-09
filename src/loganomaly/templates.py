@@ -33,3 +33,4 @@ MASKS: tuple[tuple[re.Pattern, str], ...] = (
 )
 
 # journalctl -o cat still leaves a leading level marker on some units.
+LEADING_NOISE = re.compile(r"^(?:<\d+>|\[\s*\d+\.\d+\]\s*)")
