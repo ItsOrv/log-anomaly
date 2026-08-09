@@ -30,3 +30,4 @@ MASKS: tuple[tuple[re.Pattern, str], ...] = (
     # No trailing \b: durations and sizes are glued to their unit, so
     # "12ms" and "900ms" have to collapse to the same template too.
     (re.compile(r"(?<![\w.])\d+(?:\.\d+)?"), "<NUM>"),
+)
