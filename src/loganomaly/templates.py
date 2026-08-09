@@ -28,3 +28,5 @@ MASKS: tuple[tuple[re.Pattern, str], ...] = (
     (re.compile(r"\b0x[0-9a-fA-F]+\b"), "<HEX>"),
     (re.compile(r"\b[0-9a-fA-F]{16,}\b"), "<HASH>"),
     # No trailing \b: durations and sizes are glued to their unit, so
+    # "12ms" and "900ms" have to collapse to the same template too.
+    (re.compile(r"(?<![\w.])\d+(?:\.\d+)?"), "<NUM>"),
