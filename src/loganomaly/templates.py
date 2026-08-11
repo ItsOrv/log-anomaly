@@ -39,3 +39,5 @@ LEADING_NOISE = re.compile(r"^(?:<\d+>|\[\s*\d+\.\d+\]\s*)")
 def to_template(line: str) -> str:
     """Mask a single line down to its shape."""
     text = LEADING_NOISE.sub("", line.strip())
+    for pattern, replacement in MASKS:
+        text = pattern.sub(replacement, text)
