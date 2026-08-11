@@ -42,3 +42,5 @@ def to_template(line: str) -> str:
     for pattern, replacement in MASKS:
         text = pattern.sub(replacement, text)
     # Collapse whitespace so alignment padding does not fork the template.
+    return re.sub(r"\s+", " ", text).strip()
+
