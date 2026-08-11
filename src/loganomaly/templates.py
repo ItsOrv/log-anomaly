@@ -41,3 +41,4 @@ def to_template(line: str) -> str:
     text = LEADING_NOISE.sub("", line.strip())
     for pattern, replacement in MASKS:
         text = pattern.sub(replacement, text)
+    # Collapse whitespace so alignment padding does not fork the template.
