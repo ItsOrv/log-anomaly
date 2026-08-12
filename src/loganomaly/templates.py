@@ -50,3 +50,4 @@ class TemplateIndex:
     """Templates seen during fitting, in frequency order."""
 
     templates: list[str]
+    counts: Counter
