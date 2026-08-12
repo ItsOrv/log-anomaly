@@ -45,3 +45,5 @@ def to_template(line: str) -> str:
     return re.sub(r"\s+", " ", text).strip()
 
 
+@dataclass
+class TemplateIndex:
