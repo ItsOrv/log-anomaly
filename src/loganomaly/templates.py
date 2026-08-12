@@ -47,3 +47,4 @@ def to_template(line: str) -> str:
 
 @dataclass
 class TemplateIndex:
+    """Templates seen during fitting, in frequency order."""
