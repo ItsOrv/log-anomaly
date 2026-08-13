@@ -53,3 +53,4 @@ class TemplateIndex:
     counts: Counter
 
     @property
+    def size(self) -> int:
