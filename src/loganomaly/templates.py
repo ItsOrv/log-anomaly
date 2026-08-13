@@ -51,3 +51,5 @@ class TemplateIndex:
 
     templates: list[str]
     counts: Counter
+
+    @property
