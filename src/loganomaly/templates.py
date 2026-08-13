@@ -54,3 +54,5 @@ class TemplateIndex:
 
     @property
     def size(self) -> int:
+        return len(self.templates)
+
