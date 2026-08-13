@@ -56,3 +56,5 @@ class TemplateIndex:
     def size(self) -> int:
         return len(self.templates)
 
+    def position(self, template: str) -> int:
+        """Column for this template, or -1 when it was never seen while fitting."""
