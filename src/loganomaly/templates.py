@@ -59,3 +59,5 @@ class TemplateIndex:
     def position(self, template: str) -> int:
         """Column for this template, or -1 when it was never seen while fitting."""
         return self._lookup.get(template, -1)
+
+    def __post_init__(self):
