@@ -61,3 +61,4 @@ class TemplateIndex:
         return self._lookup.get(template, -1)
 
     def __post_init__(self):
+        self._lookup = {template: i for i, template in enumerate(self.templates)}
