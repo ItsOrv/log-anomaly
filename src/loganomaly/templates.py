@@ -65,3 +65,5 @@ class TemplateIndex:
 
 
 def mine_templates(lines, min_count: int = 5, max_templates: int = 500) -> TemplateIndex:
+    """Collect the templates worth tracking.
+
