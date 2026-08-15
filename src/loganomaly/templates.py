@@ -64,3 +64,4 @@ class TemplateIndex:
         self._lookup = {template: i for i, template in enumerate(self.templates)}
 
 
+def mine_templates(lines, min_count: int = 5, max_templates: int = 500) -> TemplateIndex:
