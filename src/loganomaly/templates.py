@@ -73,3 +73,4 @@ def mine_templates(lines, min_count: int = 5, max_templates: int = 500) -> Templ
     """
     counts = Counter(to_template(line) for line in lines if line.strip())
     frequent = [t for t, c in counts.most_common(max_templates) if c >= min_count]
+    return TemplateIndex(templates=frequent, counts=counts)
