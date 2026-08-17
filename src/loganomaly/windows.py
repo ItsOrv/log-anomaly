@@ -1,2 +1,4 @@
 """Group lines into windows and count which templates appear in each.
 
+Windows are a fixed number of lines rather than a fixed span of time. Log
+volume swings by orders of magnitude between a quiet night and a deploy, and
