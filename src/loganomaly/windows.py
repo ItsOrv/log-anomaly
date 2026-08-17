@@ -3,3 +3,5 @@
 Windows are a fixed number of lines rather than a fixed span of time. Log
 volume swings by orders of magnitude between a quiet night and a deploy, and
 time windows make the model spend its capacity learning that rather than
+learning which events go together.
+"""
