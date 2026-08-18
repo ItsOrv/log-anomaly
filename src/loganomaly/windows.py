@@ -5,3 +5,4 @@ volume swings by orders of magnitude between a quiet night and a deploy, and
 time windows make the model spend its capacity learning that rather than
 learning which events go together.
 """
+from __future__ import annotations
