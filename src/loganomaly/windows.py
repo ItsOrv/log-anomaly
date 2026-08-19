@@ -14,3 +14,5 @@ import numpy as np
 from .templates import TemplateIndex, to_template
 
 
+@dataclass(frozen=True)
+class WindowSpec:
