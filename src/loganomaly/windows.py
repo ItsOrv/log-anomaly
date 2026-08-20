@@ -17,3 +17,5 @@ from .templates import TemplateIndex, to_template
 @dataclass(frozen=True)
 class WindowSpec:
     size: int = 200
+    stride: int = 100
+
