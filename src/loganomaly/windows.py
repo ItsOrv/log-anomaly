@@ -19,3 +19,4 @@ class WindowSpec:
     size: int = 200
     stride: int = 100
 
+    def __post_init__(self):
