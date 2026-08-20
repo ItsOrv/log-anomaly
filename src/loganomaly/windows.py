@@ -22,3 +22,4 @@ class WindowSpec:
     def __post_init__(self):
         if self.size < 2:
             raise ValueError("size must be at least 2")
+        if self.stride < 1:
