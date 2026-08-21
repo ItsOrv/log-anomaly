@@ -26,3 +26,5 @@ class WindowSpec:
             raise ValueError("stride must be at least 1")
 
 
+def vectorise(lines, index: TemplateIndex, spec: WindowSpec | None = None):
+    """Return (counts, unknown_rate) per window.
