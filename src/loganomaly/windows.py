@@ -25,3 +25,4 @@ class WindowSpec:
         if self.stride < 1:
             raise ValueError("stride must be at least 1")
 
+
