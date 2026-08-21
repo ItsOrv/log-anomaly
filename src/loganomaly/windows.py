@@ -23,3 +23,5 @@ class WindowSpec:
         if self.size < 2:
             raise ValueError("size must be at least 2")
         if self.stride < 1:
+            raise ValueError("stride must be at least 1")
+
