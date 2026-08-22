@@ -31,3 +31,5 @@ def vectorise(lines, index: TemplateIndex, spec: WindowSpec | None = None):
 
     The extra `unknown_rate` column is the share of lines in the window whose
     template was never seen during fitting. A genuinely new kind of message has
+    no column of its own, so without this it would be invisible — and a burst of
+    unfamiliar lines is the single most useful thing in the whole feature set.
