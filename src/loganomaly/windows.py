@@ -28,3 +28,5 @@ class WindowSpec:
 
 def vectorise(lines, index: TemplateIndex, spec: WindowSpec | None = None):
     """Return (counts, unknown_rate) per window.
+
+    The extra `unknown_rate` column is the share of lines in the window whose
