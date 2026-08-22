@@ -30,3 +30,4 @@ def vectorise(lines, index: TemplateIndex, spec: WindowSpec | None = None):
     """Return (counts, unknown_rate) per window.
 
     The extra `unknown_rate` column is the share of lines in the window whose
+    template was never seen during fitting. A genuinely new kind of message has
