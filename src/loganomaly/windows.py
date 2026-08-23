@@ -34,3 +34,5 @@ def vectorise(lines, index: TemplateIndex, spec: WindowSpec | None = None):
     no column of its own, so without this it would be invisible — and a burst of
     unfamiliar lines is the single most useful thing in the whole feature set.
     """
+    spec = spec or WindowSpec()
+    lines = [line for line in lines if line.strip()]
