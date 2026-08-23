@@ -36,3 +36,4 @@ def vectorise(lines, index: TemplateIndex, spec: WindowSpec | None = None):
     """
     spec = spec or WindowSpec()
     lines = [line for line in lines if line.strip()]
+    if len(lines) < spec.size:
