@@ -42,3 +42,5 @@ def vectorise(lines, index: TemplateIndex, spec: WindowSpec | None = None):
     templates = [to_template(line) for line in lines]
     positions = np.array([index.position(template) for template in templates])
 
+    rows = []
+    for start in range(0, len(lines) - spec.size + 1, spec.stride):
