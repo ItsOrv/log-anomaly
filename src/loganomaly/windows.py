@@ -44,3 +44,4 @@ def vectorise(lines, index: TemplateIndex, spec: WindowSpec | None = None):
 
     rows = []
     for start in range(0, len(lines) - spec.size + 1, spec.stride):
+        chunk = positions[start: start + spec.size]
