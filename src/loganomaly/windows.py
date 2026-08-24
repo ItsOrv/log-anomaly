@@ -40,3 +40,5 @@ def vectorise(lines, index: TemplateIndex, spec: WindowSpec | None = None):
         raise ValueError(f"need at least {spec.size} lines, got {len(lines)}")
 
     templates = [to_template(line) for line in lines]
+    positions = np.array([index.position(template) for template in templates])
+
