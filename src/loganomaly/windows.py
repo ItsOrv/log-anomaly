@@ -51,3 +51,5 @@ def vectorise(lines, index: TemplateIndex, spec: WindowSpec | None = None):
         if len(known):
             np.add.at(counts, known, 1.0)
         counts[-1] = float((chunk < 0).sum())
+        rows.append(counts / spec.size)
+
