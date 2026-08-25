@@ -48,3 +48,5 @@ def vectorise(lines, index: TemplateIndex, spec: WindowSpec | None = None):
         counts = np.zeros(index.size + 1, dtype=np.float32)
 
         known = chunk[chunk >= 0]
+        if len(known):
+            np.add.at(counts, known, 1.0)
