@@ -50,3 +50,4 @@ def vectorise(lines, index: TemplateIndex, spec: WindowSpec | None = None):
         known = chunk[chunk >= 0]
         if len(known):
             np.add.at(counts, known, 1.0)
+        counts[-1] = float((chunk < 0).sum())
