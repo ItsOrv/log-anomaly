@@ -47,3 +47,4 @@ def vectorise(lines, index: TemplateIndex, spec: WindowSpec | None = None):
         chunk = positions[start: start + spec.size]
         counts = np.zeros(index.size + 1, dtype=np.float32)
 
+        known = chunk[chunk >= 0]
