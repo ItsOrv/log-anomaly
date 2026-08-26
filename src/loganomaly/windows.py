@@ -53,3 +53,4 @@ def vectorise(lines, index: TemplateIndex, spec: WindowSpec | None = None):
         counts[-1] = float((chunk < 0).sum())
         rows.append(counts / spec.size)
 
+    return np.asarray(rows, dtype=np.float32)
