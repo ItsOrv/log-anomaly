@@ -1,2 +1,4 @@
 """A dense autoencoder over template-count vectors.
 
+Trained on ordinary traffic only. Anything it reconstructs badly is something
+it has not seen enough of, which is as close to "anomalous" as an unsupervised
