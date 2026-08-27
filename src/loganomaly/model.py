@@ -3,3 +3,5 @@
 Trained on ordinary traffic only. Anything it reconstructs badly is something
 it has not seen enough of, which is as close to "anomalous" as an unsupervised
 detector gets. Reconstruction error is the score; there is no label to fit.
+"""
+from __future__ import annotations
