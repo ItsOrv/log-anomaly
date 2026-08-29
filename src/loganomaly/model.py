@@ -18,3 +18,5 @@ from tensorflow import keras
 
 
 @dataclass
+class TrainConfig:
+    bottleneck: int = 16
