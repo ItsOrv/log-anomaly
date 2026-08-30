@@ -20,3 +20,4 @@ from tensorflow import keras
 @dataclass
 class TrainConfig:
     bottleneck: int = 16
+    hidden: int = 64
