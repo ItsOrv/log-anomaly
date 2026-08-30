@@ -21,3 +21,5 @@ from tensorflow import keras
 class TrainConfig:
     bottleneck: int = 16
     hidden: int = 64
+    epochs: int = 60
+    batch_size: int = 32
