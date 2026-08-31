@@ -28,3 +28,4 @@ class TrainConfig:
     validation_split: float = 0.2
     seed: int = 0
 
+
