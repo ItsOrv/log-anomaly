@@ -29,3 +29,5 @@ class TrainConfig:
     seed: int = 0
 
 
+def build_autoencoder(n_features: int, config: TrainConfig) -> keras.Model:
+    inputs = keras.Input(shape=(n_features,))
