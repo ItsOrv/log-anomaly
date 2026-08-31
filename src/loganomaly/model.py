@@ -26,3 +26,5 @@ class TrainConfig:
     learning_rate: float = 1e-3
     patience: int = 8
     validation_split: float = 0.2
+    seed: int = 0
+
