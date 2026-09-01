@@ -37,3 +37,4 @@ def build_autoencoder(n_features: int, config: TrainConfig) -> keras.Model:
     # Inputs are shares of a window, so they live in [0, 1].
     outputs = keras.layers.Dense(n_features, activation="sigmoid")(decoded)
 
+    model = keras.Model(inputs, outputs, name="log_autoencoder")
