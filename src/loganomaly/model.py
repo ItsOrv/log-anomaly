@@ -35,3 +35,5 @@ def build_autoencoder(n_features: int, config: TrainConfig) -> keras.Model:
     encoded = keras.layers.Dense(config.bottleneck, activation="relu")(encoded)
     decoded = keras.layers.Dense(config.hidden, activation="relu")(encoded)
     # Inputs are shares of a window, so they live in [0, 1].
+    outputs = keras.layers.Dense(n_features, activation="sigmoid")(decoded)
+
