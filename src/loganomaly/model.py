@@ -32,3 +32,5 @@ class TrainConfig:
 def build_autoencoder(n_features: int, config: TrainConfig) -> keras.Model:
     inputs = keras.Input(shape=(n_features,))
     encoded = keras.layers.Dense(config.hidden, activation="relu")(inputs)
+    encoded = keras.layers.Dense(config.bottleneck, activation="relu")(encoded)
+    decoded = keras.layers.Dense(config.hidden, activation="relu")(encoded)
