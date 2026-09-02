@@ -38,3 +38,5 @@ def build_autoencoder(n_features: int, config: TrainConfig) -> keras.Model:
     outputs = keras.layers.Dense(n_features, activation="sigmoid")(decoded)
 
     model = keras.Model(inputs, outputs, name="log_autoencoder")
+    model.compile(
+        optimizer=keras.optimizers.Adam(learning_rate=config.learning_rate),
