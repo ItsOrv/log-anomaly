@@ -41,3 +41,5 @@ def build_autoencoder(n_features: int, config: TrainConfig) -> keras.Model:
     model.compile(
         optimizer=keras.optimizers.Adam(learning_rate=config.learning_rate),
         loss="mse",
+    )
+    return model
