@@ -46,3 +46,4 @@ def build_autoencoder(n_features: int, config: TrainConfig) -> keras.Model:
 
 
 def train(x: np.ndarray, config: TrainConfig | None = None):
+    config = config or TrainConfig()
