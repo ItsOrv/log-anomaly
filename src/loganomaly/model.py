@@ -43,3 +43,4 @@ def build_autoencoder(n_features: int, config: TrainConfig) -> keras.Model:
         loss="mse",
     )
     return model
+
