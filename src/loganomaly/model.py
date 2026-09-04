@@ -54,3 +54,4 @@ def train(x: np.ndarray, config: TrainConfig | None = None):
         monitor="val_loss",
         patience=config.patience,
         restore_best_weights=True,
+    )
