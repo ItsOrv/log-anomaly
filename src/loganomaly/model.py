@@ -52,3 +52,5 @@ def train(x: np.ndarray, config: TrainConfig | None = None):
     model = build_autoencoder(x.shape[1], config)
     stopping = keras.callbacks.EarlyStopping(
         monitor="val_loss",
+        patience=config.patience,
+        restore_best_weights=True,
