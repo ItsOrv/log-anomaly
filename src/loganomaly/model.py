@@ -50,3 +50,5 @@ def train(x: np.ndarray, config: TrainConfig | None = None):
     keras.utils.set_random_seed(config.seed)
 
     model = build_autoencoder(x.shape[1], config)
+    stopping = keras.callbacks.EarlyStopping(
+        monitor="val_loss",
