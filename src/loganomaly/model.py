@@ -49,3 +49,4 @@ def train(x: np.ndarray, config: TrainConfig | None = None):
     config = config or TrainConfig()
     keras.utils.set_random_seed(config.seed)
 
+    model = build_autoencoder(x.shape[1], config)
