@@ -60,3 +60,4 @@ def train(x: np.ndarray, config: TrainConfig | None = None):
         epochs=config.epochs,
         batch_size=config.batch_size,
         validation_split=config.validation_split,
+        callbacks=[stopping],
