@@ -55,3 +55,5 @@ def train(x: np.ndarray, config: TrainConfig | None = None):
         patience=config.patience,
         restore_best_weights=True,
     )
+    history = model.fit(
+        x, x,
