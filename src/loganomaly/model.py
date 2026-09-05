@@ -57,3 +57,4 @@ def train(x: np.ndarray, config: TrainConfig | None = None):
     )
     history = model.fit(
         x, x,
+        epochs=config.epochs,
