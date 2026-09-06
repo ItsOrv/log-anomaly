@@ -66,3 +66,4 @@ def train(x: np.ndarray, config: TrainConfig | None = None):
     return model, history
 
 
+def reconstruction_error(model: keras.Model, x: np.ndarray) -> np.ndarray:
