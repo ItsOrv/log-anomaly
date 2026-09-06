@@ -63,3 +63,4 @@ def train(x: np.ndarray, config: TrainConfig | None = None):
         callbacks=[stopping],
         verbose=0,
     )
+    return model, history
