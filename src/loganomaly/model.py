@@ -64,3 +64,5 @@ def train(x: np.ndarray, config: TrainConfig | None = None):
         verbose=0,
     )
     return model, history
+
+
