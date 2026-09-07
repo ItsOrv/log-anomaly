@@ -67,3 +67,5 @@ def train(x: np.ndarray, config: TrainConfig | None = None):
 
 
 def reconstruction_error(model: keras.Model, x: np.ndarray) -> np.ndarray:
+    predicted = model.predict(x, verbose=0)
+    return np.mean(np.square(x - predicted), axis=1)
