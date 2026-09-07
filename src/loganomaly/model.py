@@ -70,3 +70,5 @@ def reconstruction_error(model: keras.Model, x: np.ndarray) -> np.ndarray:
     predicted = model.predict(x, verbose=0)
     return np.mean(np.square(x - predicted), axis=1)
 
+
+def threshold_from_quantile(errors: np.ndarray, quantile: float = 0.99) -> float:
