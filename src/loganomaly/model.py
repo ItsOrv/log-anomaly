@@ -73,3 +73,5 @@ def reconstruction_error(model: keras.Model, x: np.ndarray) -> np.ndarray:
 
 def threshold_from_quantile(errors: np.ndarray, quantile: float = 0.99) -> float:
     """Alert budget, not a statistical claim.
+
+    q=0.99 on the training set means roughly one alert per hundred windows on
