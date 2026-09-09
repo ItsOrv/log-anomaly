@@ -78,3 +78,4 @@ def threshold_from_quantile(errors: np.ndarray, quantile: float = 0.99) -> float
     traffic that looked like training. Pick it from how many alerts anyone will
     actually read.
     """
+    return float(np.quantile(errors, quantile))
