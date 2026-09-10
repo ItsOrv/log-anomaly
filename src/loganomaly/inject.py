@@ -3,3 +3,5 @@
 There is no labelled incident set, so evaluation means planting things whose
 location is known and asking whether they come back. Three kinds, because they
 are visible to different parts of the feature vector and a detector can easily
+catch one while missing the others:
+
