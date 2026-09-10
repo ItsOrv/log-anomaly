@@ -6,3 +6,5 @@ are visible to different parts of the feature vector and a detector can easily
 catch one while missing the others:
 
 - `novel`   lines that never appear in training, e.g. a new stack trace
+- `burst`   a familiar template firing far more than usual, e.g. a retry storm
+- `silence` a normally constant template stopping, e.g. a dead heartbeat
