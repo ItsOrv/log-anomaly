@@ -14,3 +14,4 @@ The last one matters: most log detectors only look for things appearing.
 from __future__ import annotations
 
 import random
+from dataclasses import dataclass, field
