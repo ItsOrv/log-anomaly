@@ -18,3 +18,5 @@ from dataclasses import dataclass, field
 
 
 @dataclass
+class Injection:
+    kind: str
