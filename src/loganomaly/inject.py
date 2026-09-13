@@ -23,3 +23,5 @@ class Injection:
     start_line: int
     length: int
 
+
+NOVEL_LINES = [
