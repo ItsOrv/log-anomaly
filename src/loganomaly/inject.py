@@ -25,3 +25,4 @@ class Injection:
 
 
 NOVEL_LINES = [
+    "kernel: BUG: unable to handle kernel NULL pointer dereference at 0000000000000018",
