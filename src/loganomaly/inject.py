@@ -21,3 +21,5 @@ from dataclasses import dataclass, field
 class Injection:
     kind: str
     start_line: int
+    length: int
+
