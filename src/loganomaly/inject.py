@@ -29,3 +29,5 @@ NOVEL_LINES = [
     "segfault at 7ffd err 4 in libc.so.6",
     "OOM killer: killed process 4821 (postgres) total-vm:8912345kB",
     "I/O error, dev sda, sector 128934 op 0x1:(WRITE)",
+]
+
