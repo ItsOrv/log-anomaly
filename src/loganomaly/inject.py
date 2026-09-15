@@ -32,3 +32,5 @@ NOVEL_LINES = [
 ]
 
 
+@dataclass
+class InjectionResult:
