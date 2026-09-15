@@ -34,3 +34,4 @@ NOVEL_LINES = [
 
 @dataclass
 class InjectionResult:
+    lines: list
