@@ -35,3 +35,5 @@ NOVEL_LINES = [
 @dataclass
 class InjectionResult:
     lines: list
+    injections: list = field(default_factory=list)
+
