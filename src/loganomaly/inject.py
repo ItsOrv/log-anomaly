@@ -40,3 +40,4 @@ class InjectionResult:
 
 def inject(lines, seed: int = 0, count: int = 6, span: int = 120) -> InjectionResult:
     """Return a copy of `lines` with anomalies planted at recorded offsets."""
+    rng = random.Random(seed)
