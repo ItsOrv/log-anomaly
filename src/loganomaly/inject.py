@@ -46,3 +46,5 @@ def inject(lines, seed: int = 0, count: int = 6, span: int = 120) -> InjectionRe
 
     # Something that fires steadily is what "silence" can be carved out of.
     from collections import Counter
+
+    from .templates import to_template
