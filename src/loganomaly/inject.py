@@ -51,3 +51,4 @@ def inject(lines, seed: int = 0, count: int = 6, span: int = 120) -> InjectionRe
 
     counts = Counter(to_template(line) for line in output)
     steady_template = counts.most_common(1)[0][0] if counts else None
+
