@@ -55,3 +55,5 @@ def inject(lines, seed: int = 0, count: int = 6, span: int = 120) -> InjectionRe
     for index in range(count):
         kind = ("novel", "burst", "silence")[index % 3]
         # Keep injections clear of the edges so windows around them are intact.
+        start = rng.randint(span, max(span + 1, len(output) - 2 * span))
+
