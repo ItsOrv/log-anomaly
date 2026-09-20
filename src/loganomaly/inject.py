@@ -61,3 +61,5 @@ def inject(lines, seed: int = 0, count: int = 6, span: int = 120) -> InjectionRe
             payload = [rng.choice(NOVEL_LINES) for _ in range(span)]
             output[start: start] = payload
             injections.append(Injection(kind, start, span))
+
+        elif kind == "burst":
