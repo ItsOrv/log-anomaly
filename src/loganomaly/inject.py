@@ -63,3 +63,4 @@ def inject(lines, seed: int = 0, count: int = 6, span: int = 120) -> InjectionRe
             injections.append(Injection(kind, start, span))
 
         elif kind == "burst":
+            source = output[rng.randint(0, len(output) - 1)]
