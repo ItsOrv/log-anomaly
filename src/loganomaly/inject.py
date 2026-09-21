@@ -71,3 +71,4 @@ def inject(lines, seed: int = 0, count: int = 6, span: int = 120) -> InjectionRe
             if steady_template is None:
                 continue
             # Drop the steady template from this stretch, leaving the rest.
+            window = output[start: start + span]
