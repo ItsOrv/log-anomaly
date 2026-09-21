@@ -67,3 +67,5 @@ def inject(lines, seed: int = 0, count: int = 6, span: int = 120) -> InjectionRe
             output[start: start] = [source] * span
             injections.append(Injection(kind, start, span))
 
+        else:
+            if steady_template is None:
