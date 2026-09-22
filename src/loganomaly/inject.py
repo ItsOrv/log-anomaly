@@ -77,3 +77,4 @@ def inject(lines, seed: int = 0, count: int = 6, span: int = 120) -> InjectionRe
                 continue
             output[start: start + span] = kept
             injections.append(Injection(kind, start, len(kept)))
+
