@@ -83,3 +83,4 @@ def inject(lines, seed: int = 0, count: int = 6, span: int = 120) -> InjectionRe
 
 def label_windows(n_windows: int, injections, window_size: int, stride: int):
     """1 for windows overlapping an injection, 0 otherwise."""
+    labels = [0] * n_windows
