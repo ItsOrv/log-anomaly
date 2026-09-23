@@ -80,3 +80,4 @@ def inject(lines, seed: int = 0, count: int = 6, span: int = 120) -> InjectionRe
 
     return InjectionResult(lines=output, injections=injections)
 
+
