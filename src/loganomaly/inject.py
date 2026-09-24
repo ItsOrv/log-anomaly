@@ -87,3 +87,5 @@ def label_windows(n_windows: int, injections, window_size: int, stride: int):
     for injection in injections:
         first = max(0, (injection.start_line - window_size) // stride + 1)
         last = min(n_windows - 1, (injection.start_line + injection.length) // stride)
+        for index in range(first, last + 1):
+            labels[index] = 1
