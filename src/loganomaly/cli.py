@@ -14,3 +14,4 @@ from .templates import mine_templates
 from .windows import WindowSpec, vectorise
 
 
+def read_lines(path: str) -> list[str]:
