@@ -12,3 +12,5 @@ from .inject import inject, label_windows
 from .model import TrainConfig, reconstruction_error, threshold_from_quantile, train
 from .templates import mine_templates
 from .windows import WindowSpec, vectorise
+
+
