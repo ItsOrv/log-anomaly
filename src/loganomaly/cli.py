@@ -15,3 +15,5 @@ from .windows import WindowSpec, vectorise
 
 
 def read_lines(path: str) -> list[str]:
+    with open(path, encoding="utf-8", errors="replace") as handle:
+        return [line for line in handle.read().splitlines() if line.strip()]
