@@ -20,3 +20,4 @@ def read_lines(path: str) -> list[str]:
 
 
 def cmd_templates(args) -> int:
+    lines = read_lines(args.path)
