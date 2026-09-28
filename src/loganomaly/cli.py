@@ -21,3 +21,5 @@ def read_lines(path: str) -> list[str]:
 
 def cmd_templates(args) -> int:
     lines = read_lines(args.path)
+    index = mine_templates(lines, min_count=args.min_count, max_templates=args.max_templates)
+    covered = sum(index.counts[t] for t in index.templates)
