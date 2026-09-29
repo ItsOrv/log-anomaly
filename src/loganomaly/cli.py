@@ -26,3 +26,4 @@ def cmd_templates(args) -> int:
 
     print(f"{len(lines):,} lines")
     print(f"{len(index.counts):,} distinct templates")
+    print(f"{index.size} kept, covering {covered / len(lines):.1%} of lines\n")
