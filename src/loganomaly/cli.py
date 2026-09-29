@@ -24,3 +24,5 @@ def cmd_templates(args) -> int:
     index = mine_templates(lines, min_count=args.min_count, max_templates=args.max_templates)
     covered = sum(index.counts[t] for t in index.templates)
 
+    print(f"{len(lines):,} lines")
+    print(f"{len(index.counts):,} distinct templates")
