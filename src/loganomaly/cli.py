@@ -30,3 +30,5 @@ def cmd_templates(args) -> int:
     for template in index.templates[: args.show]:
         print(f"{index.counts[template]:8,}  {template[:110]}")
     return 0
+
+
