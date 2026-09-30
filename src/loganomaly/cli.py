@@ -32,3 +32,5 @@ def cmd_templates(args) -> int:
     return 0
 
 
+def cmd_evaluate(args) -> int:
+    lines = read_lines(args.path)
