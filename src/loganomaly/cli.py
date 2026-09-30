@@ -29,3 +29,4 @@ def cmd_templates(args) -> int:
     print(f"{index.size} kept, covering {covered / len(lines):.1%} of lines\n")
     for template in index.templates[: args.show]:
         print(f"{index.counts[template]:8,}  {template[:110]}")
+    return 0
