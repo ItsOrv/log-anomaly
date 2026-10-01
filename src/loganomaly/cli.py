@@ -34,3 +34,4 @@ def cmd_templates(args) -> int:
 
 def cmd_evaluate(args) -> int:
     lines = read_lines(args.path)
+    split = int(len(lines) * args.train_fraction)
