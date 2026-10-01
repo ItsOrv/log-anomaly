@@ -38,3 +38,5 @@ def cmd_evaluate(args) -> int:
     train_lines, test_lines = lines[:split], lines[split:]
     print(f"{len(train_lines):,} lines to fit, {len(test_lines):,} to score", flush=True)
 
+    index = mine_templates(train_lines, min_count=args.min_count)
+    spec = WindowSpec(size=args.window, stride=args.stride)
