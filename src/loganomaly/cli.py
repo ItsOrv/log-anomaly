@@ -37,3 +37,4 @@ def cmd_evaluate(args) -> int:
     split = int(len(lines) * args.train_fraction)
     train_lines, test_lines = lines[:split], lines[split:]
     print(f"{len(train_lines):,} lines to fit, {len(test_lines):,} to score", flush=True)
+
