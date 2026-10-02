@@ -44,3 +44,5 @@ def cmd_evaluate(args) -> int:
 
     x_train = vectorise(train_lines, index, spec)
     model, _ = train(x_train, TrainConfig(seed=args.seed))
+
+    train_errors = reconstruction_error(model, x_train)
