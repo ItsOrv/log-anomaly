@@ -43,3 +43,4 @@ def cmd_evaluate(args) -> int:
     print(f"{index.size} templates tracked", flush=True)
 
     x_train = vectorise(train_lines, index, spec)
+    model, _ = train(x_train, TrainConfig(seed=args.seed))
