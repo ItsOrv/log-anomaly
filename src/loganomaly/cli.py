@@ -40,3 +40,4 @@ def cmd_evaluate(args) -> int:
 
     index = mine_templates(train_lines, min_count=args.min_count)
     spec = WindowSpec(size=args.window, stride=args.stride)
+    print(f"{index.size} templates tracked", flush=True)
