@@ -49,3 +49,4 @@ def cmd_evaluate(args) -> int:
     threshold = threshold_from_quantile(train_errors, args.quantile)
 
     result = inject(test_lines, seed=args.seed, count=args.injections)
+    x_test = vectorise(result.lines, index, spec)
