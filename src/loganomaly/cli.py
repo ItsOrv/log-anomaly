@@ -46,3 +46,4 @@ def cmd_evaluate(args) -> int:
     model, _ = train(x_train, TrainConfig(seed=args.seed))
 
     train_errors = reconstruction_error(model, x_train)
+    threshold = threshold_from_quantile(train_errors, args.quantile)
