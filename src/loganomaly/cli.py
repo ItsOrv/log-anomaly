@@ -47,3 +47,5 @@ def cmd_evaluate(args) -> int:
 
     train_errors = reconstruction_error(model, x_train)
     threshold = threshold_from_quantile(train_errors, args.quantile)
+
+    result = inject(test_lines, seed=args.seed, count=args.injections)
