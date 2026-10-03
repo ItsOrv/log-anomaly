@@ -50,3 +50,5 @@ def cmd_evaluate(args) -> int:
 
     result = inject(test_lines, seed=args.seed, count=args.injections)
     x_test = vectorise(result.lines, index, spec)
+    labels = np.array(label_windows(len(x_test), result.injections, spec.size, spec.stride))
+    errors = reconstruction_error(model, x_test)
