@@ -55,3 +55,4 @@ def cmd_evaluate(args) -> int:
 
     flagged = errors > threshold
     caught = {}
+    for injection in result.injections:
