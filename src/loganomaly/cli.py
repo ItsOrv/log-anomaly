@@ -53,3 +53,5 @@ def cmd_evaluate(args) -> int:
     labels = np.array(label_windows(len(x_test), result.injections, spec.size, spec.stride))
     errors = reconstruction_error(model, x_test)
 
+    flagged = errors > threshold
+    caught = {}
