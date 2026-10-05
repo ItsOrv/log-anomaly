@@ -59,3 +59,5 @@ def cmd_evaluate(args) -> int:
         window_labels = np.array(
             label_windows(len(x_test), [injection], spec.size, spec.stride), dtype=bool
         )
+        caught.setdefault(injection.kind, []).append(bool((flagged & window_labels).any()))
+
