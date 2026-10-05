@@ -58,3 +58,4 @@ def cmd_evaluate(args) -> int:
     for injection in result.injections:
         window_labels = np.array(
             label_windows(len(x_test), [injection], spec.size, spec.stride), dtype=bool
+        )
