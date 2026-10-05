@@ -62,3 +62,5 @@ def cmd_evaluate(args) -> int:
         caught.setdefault(injection.kind, []).append(bool((flagged & window_labels).any()))
 
     true_positive = int((flagged & (labels == 1)).sum())
+    false_positive = int((flagged & (labels == 0)).sum())
+    clean_windows = int((labels == 0).sum())
