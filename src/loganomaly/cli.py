@@ -66,3 +66,4 @@ def cmd_evaluate(args) -> int:
     clean_windows = int((labels == 0).sum())
 
     # Threshold-free first: how well does the score rank injected windows above
+    # clean ones, independent of where anyone draws the line.
