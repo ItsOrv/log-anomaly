@@ -67,3 +67,5 @@ def cmd_evaluate(args) -> int:
 
     # Threshold-free first: how well does the score rank injected windows above
     # clean ones, independent of where anyone draws the line.
+    order = np.argsort(errors)[::-1]
+    top_k = order[: int(labels.sum())]
