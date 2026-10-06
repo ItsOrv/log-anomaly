@@ -64,3 +64,5 @@ def cmd_evaluate(args) -> int:
     true_positive = int((flagged & (labels == 1)).sum())
     false_positive = int((flagged & (labels == 0)).sum())
     clean_windows = int((labels == 0).sum())
+
+    # Threshold-free first: how well does the score rank injected windows above
