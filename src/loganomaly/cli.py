@@ -73,3 +73,5 @@ def cmd_evaluate(args) -> int:
     # The last column is the share of lines whose template is new. If that
     # alone ranks as well as the model, the model is not earning its keep.
     unknown_rate = x_test[:, -1]
+
+    report = {
