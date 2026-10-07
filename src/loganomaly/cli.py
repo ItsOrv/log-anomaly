@@ -70,3 +70,5 @@ def cmd_evaluate(args) -> int:
     order = np.argsort(errors)[::-1]
     top_k = order[: int(labels.sum())]
 
+    # The last column is the share of lines whose template is new. If that
+    # alone ranks as well as the model, the model is not earning its keep.
