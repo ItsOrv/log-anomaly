@@ -69,3 +69,4 @@ def cmd_evaluate(args) -> int:
     # clean ones, independent of where anyone draws the line.
     order = np.argsort(errors)[::-1]
     top_k = order[: int(labels.sum())]
+
