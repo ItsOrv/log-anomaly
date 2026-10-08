@@ -75,3 +75,4 @@ def cmd_evaluate(args) -> int:
     unknown_rate = x_test[:, -1]
 
     report = {
+        "average_precision": round(float(average_precision_score(labels, errors)), 3),
