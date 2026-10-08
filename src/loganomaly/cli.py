@@ -76,3 +76,5 @@ def cmd_evaluate(args) -> int:
 
     report = {
         "average_precision": round(float(average_precision_score(labels, errors)), 3),
+        "roc_auc": round(float(roc_auc_score(labels, errors)), 3),
+        "baseline_unknown_rate": {
