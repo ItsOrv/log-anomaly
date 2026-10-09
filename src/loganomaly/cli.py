@@ -84,3 +84,4 @@ def cmd_evaluate(args) -> int:
         "base_rate": round(float(labels.mean()), 4),
         "precision_at_n_injected": round(float(labels[top_k].mean()), 3),
         "windows_scored": len(x_test),
+        "windows_touching_an_injection": int(labels.sum()),
