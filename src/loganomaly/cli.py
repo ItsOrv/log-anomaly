@@ -85,3 +85,5 @@ def cmd_evaluate(args) -> int:
         "precision_at_n_injected": round(float(labels[top_k].mean()), 3),
         "windows_scored": len(x_test),
         "windows_touching_an_injection": int(labels.sum()),
+        "threshold_quantile": args.quantile,
+        "flagged": int(flagged.sum()),
