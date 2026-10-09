@@ -82,3 +82,5 @@ def cmd_evaluate(args) -> int:
             "roc_auc": round(float(roc_auc_score(labels, unknown_rate)), 3),
         },
         "base_rate": round(float(labels.mean()), 4),
+        "precision_at_n_injected": round(float(labels[top_k].mean()), 3),
+        "windows_scored": len(x_test),
