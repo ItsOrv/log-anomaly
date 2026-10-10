@@ -87,3 +87,4 @@ def cmd_evaluate(args) -> int:
         "windows_touching_an_injection": int(labels.sum()),
         "threshold_quantile": args.quantile,
         "flagged": int(flagged.sum()),
+        "recall_on_injected_windows": round(true_positive / max(int(labels.sum()), 1), 3),
