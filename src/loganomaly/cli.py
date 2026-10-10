@@ -90,3 +90,4 @@ def cmd_evaluate(args) -> int:
         "recall_on_injected_windows": round(true_positive / max(int(labels.sum()), 1), 3),
         "false_alarm_rate_on_clean_windows": round(false_positive / max(clean_windows, 1), 4),
         "detected_by_kind": {
+            kind: f"{sum(values)}/{len(values)}" for kind, values in sorted(caught.items())
