@@ -88,3 +88,5 @@ def cmd_evaluate(args) -> int:
         "threshold_quantile": args.quantile,
         "flagged": int(flagged.sum()),
         "recall_on_injected_windows": round(true_positive / max(int(labels.sum()), 1), 3),
+        "false_alarm_rate_on_clean_windows": round(false_positive / max(clean_windows, 1), 4),
+        "detected_by_kind": {
