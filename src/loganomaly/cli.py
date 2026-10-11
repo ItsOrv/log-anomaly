@@ -93,3 +93,4 @@ def cmd_evaluate(args) -> int:
             kind: f"{sum(values)}/{len(values)}" for kind, values in sorted(caught.items())
         },
     }
+    print(json.dumps(report, indent=2))
