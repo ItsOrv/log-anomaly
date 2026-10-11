@@ -96,3 +96,5 @@ def cmd_evaluate(args) -> int:
     print(json.dumps(report, indent=2))
     if args.out:
         with open(args.out, "w", encoding="utf-8") as handle:
+            json.dump(report, handle, indent=2)
+    return 0
