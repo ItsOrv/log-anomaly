@@ -99,3 +99,5 @@ def cmd_evaluate(args) -> int:
             json.dump(report, handle, indent=2)
     return 0
 
+
+def main(argv=None) -> int:
