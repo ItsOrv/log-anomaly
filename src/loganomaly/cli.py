@@ -102,3 +102,5 @@ def cmd_evaluate(args) -> int:
 
 def main(argv=None) -> int:
     parser = argparse.ArgumentParser(prog="loganomaly", description=__doc__)
+    sub = parser.add_subparsers(dest="command", required=True)
+
