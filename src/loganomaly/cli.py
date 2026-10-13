@@ -105,3 +105,5 @@ def main(argv=None) -> int:
     sub = parser.add_subparsers(dest="command", required=True)
 
     p = sub.add_parser("templates", help="show what the log collapses to")
+    p.add_argument("path")
+    p.add_argument("--min-count", type=int, default=5)
