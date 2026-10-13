@@ -107,3 +107,4 @@ def main(argv=None) -> int:
     p = sub.add_parser("templates", help="show what the log collapses to")
     p.add_argument("path")
     p.add_argument("--min-count", type=int, default=5)
+    p.add_argument("--max-templates", type=int, default=500)
