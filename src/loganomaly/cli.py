@@ -110,3 +110,4 @@ def main(argv=None) -> int:
     p.add_argument("--max-templates", type=int, default=500)
     p.add_argument("--show", type=int, default=15)
     p.set_defaults(func=cmd_templates)
+
