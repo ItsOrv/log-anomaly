@@ -111,3 +111,5 @@ def main(argv=None) -> int:
     p.add_argument("--show", type=int, default=15)
     p.set_defaults(func=cmd_templates)
 
+    p = sub.add_parser("evaluate", help="fit on clean logs, score logs with planted faults")
+    p.add_argument("path")
