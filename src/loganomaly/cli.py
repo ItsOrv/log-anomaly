@@ -113,3 +113,4 @@ def main(argv=None) -> int:
 
     p = sub.add_parser("evaluate", help="fit on clean logs, score logs with planted faults")
     p.add_argument("path")
+    p.add_argument("--train-fraction", type=float, default=0.6)
