@@ -120,3 +120,5 @@ def main(argv=None) -> int:
     p.add_argument("--quantile", type=float, default=0.99)
     p.add_argument("--injections", type=int, default=6)
     p.add_argument("--seed", type=int, default=0)
+    p.add_argument("--out")
+    p.set_defaults(func=cmd_evaluate)
