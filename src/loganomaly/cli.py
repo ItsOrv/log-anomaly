@@ -117,3 +117,5 @@ def main(argv=None) -> int:
     p.add_argument("--window", type=int, default=200)
     p.add_argument("--stride", type=int, default=100)
     p.add_argument("--min-count", type=int, default=5)
+    p.add_argument("--quantile", type=float, default=0.99)
+    p.add_argument("--injections", type=int, default=6)
