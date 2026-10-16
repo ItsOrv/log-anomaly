@@ -123,3 +123,5 @@ def main(argv=None) -> int:
     p.add_argument("--out")
     p.set_defaults(func=cmd_evaluate)
 
+    args = parser.parse_args(argv)
+    return args.func(args)
