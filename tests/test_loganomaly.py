@@ -1,2 +1,4 @@
 import numpy as np
 import pytest
+
+from loganomaly.inject import inject, label_windows
