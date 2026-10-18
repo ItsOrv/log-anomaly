@@ -5,3 +5,4 @@ from loganomaly.inject import inject, label_windows
 from loganomaly.model import (
     TrainConfig,
     build_autoencoder,
+    reconstruction_error,
