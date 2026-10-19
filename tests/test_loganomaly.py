@@ -11,3 +11,4 @@ from loganomaly.model import (
 )
 from loganomaly.templates import mine_templates, to_template
 from loganomaly.windows import WindowSpec, vectorise
+
