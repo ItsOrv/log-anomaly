@@ -18,3 +18,5 @@ def make_log(n=2000):
     for i in range(n):
         lines.append(f"2026-07-22 02:37:{i % 60:02d},059 httpx INFO GET https://api.example.com/v1/{i} 200")
         lines.append(f"worker: processed job {i} in {i % 40}ms")
+        lines.append(f"heartbeat from 10.0.0.{i % 12} ok")
+    return lines
