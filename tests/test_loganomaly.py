@@ -14,3 +14,4 @@ from loganomaly.windows import WindowSpec, vectorise
 
 
 def make_log(n=2000):
+    lines = []
