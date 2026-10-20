@@ -15,3 +15,5 @@ from loganomaly.windows import WindowSpec, vectorise
 
 def make_log(n=2000):
     lines = []
+    for i in range(n):
+        lines.append(f"2026-07-22 02:37:{i % 60:02d},059 httpx INFO GET https://api.example.com/v1/{i} 200")
