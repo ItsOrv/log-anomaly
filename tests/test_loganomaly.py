@@ -21,3 +21,5 @@ def make_log(n=2000):
         lines.append(f"heartbeat from 10.0.0.{i % 12} ok")
     return lines
 
+
+def test_masking_removes_the_variable_parts():
