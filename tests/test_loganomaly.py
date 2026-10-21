@@ -23,3 +23,4 @@ def make_log(n=2000):
 
 
 def test_masking_removes_the_variable_parts():
+    left = to_template("Connected to 149.154.167.51:443 in 12ms")
