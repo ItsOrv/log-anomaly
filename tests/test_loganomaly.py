@@ -20,3 +20,4 @@ def make_log(n=2000):
         lines.append(f"worker: processed job {i} in {i % 40}ms")
         lines.append(f"heartbeat from 10.0.0.{i % 12} ok")
     return lines
+
