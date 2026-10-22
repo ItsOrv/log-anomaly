@@ -29,3 +29,4 @@ def test_masking_removes_the_variable_parts():
 
 
 def test_masking_hides_a_bot_token():
+    line = 'HTTP Request: POST https://api.telegram.org/bot8642437331:AAG8SKu4R3a2VoJAu7cBQE3j/getUpdates "200 OK"'
