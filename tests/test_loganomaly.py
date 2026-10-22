@@ -27,3 +27,5 @@ def test_masking_removes_the_variable_parts():
     right = to_template("Connected to 149.154.175.53:443 in 900ms")
     assert left == right
 
+
+def test_masking_hides_a_bot_token():
