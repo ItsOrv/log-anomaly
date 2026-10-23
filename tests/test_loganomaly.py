@@ -35,3 +35,5 @@ def test_masking_hides_a_bot_token():
     assert "8642437331" not in template
 
 
+@pytest.mark.parametrize(
+    "line,expected",
