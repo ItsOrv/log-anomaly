@@ -32,3 +32,5 @@ def test_masking_hides_a_bot_token():
     line = 'HTTP Request: POST https://api.telegram.org/bot8642437331:AAG8SKu4R3a2VoJAu7cBQE3j/getUpdates "200 OK"'
     template = to_template(line)
     assert "AAG8SKu4R3a2VoJAu7cBQE3j" not in template
+    assert "8642437331" not in template
+
