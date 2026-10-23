@@ -34,3 +34,4 @@ def test_masking_hides_a_bot_token():
     assert "AAG8SKu4R3a2VoJAu7cBQE3j" not in template
     assert "8642437331" not in template
 
+
