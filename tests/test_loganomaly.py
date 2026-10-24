@@ -37,3 +37,4 @@ def test_masking_hides_a_bot_token():
 
 @pytest.mark.parametrize(
     "line,expected",
+    [
