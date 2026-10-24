@@ -38,3 +38,5 @@ def test_masking_hides_a_bot_token():
 @pytest.mark.parametrize(
     "line,expected",
     [
+        ("user a1b2c3d4-e5f6-7890-abcd-ef1234567890 joined", "<UUID>"),
+        ("mail to ops@example.com bounced", "<EMAIL>"),
