@@ -41,3 +41,5 @@ def test_masking_hides_a_bot_token():
         ("user a1b2c3d4-e5f6-7890-abcd-ef1234567890 joined", "<UUID>"),
         ("mail to ops@example.com bounced", "<EMAIL>"),
         ("mac 52:54:00:ea:44:3c seen", "<MAC>"),
+        ("reading /var/lib/postgresql/data/base", "<PATH>"),
+    ],
