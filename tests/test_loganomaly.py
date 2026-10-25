@@ -44,3 +44,5 @@ def test_masking_hides_a_bot_token():
         ("reading /var/lib/postgresql/data/base", "<PATH>"),
     ],
 )
+def test_each_mask_fires(line, expected):
+    assert expected in to_template(line)
