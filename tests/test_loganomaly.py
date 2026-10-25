@@ -43,3 +43,4 @@ def test_masking_hides_a_bot_token():
         ("mac 52:54:00:ea:44:3c seen", "<MAC>"),
         ("reading /var/lib/postgresql/data/base", "<PATH>"),
     ],
+)
