@@ -47,3 +47,5 @@ def test_masking_hides_a_bot_token():
 def test_each_mask_fires(line, expected):
     assert expected in to_template(line)
 
+
+def test_mining_keeps_frequent_templates_only():
