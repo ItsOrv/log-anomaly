@@ -46,3 +46,4 @@ def test_masking_hides_a_bot_token():
 )
 def test_each_mask_fires(line, expected):
     assert expected in to_template(line)
+
