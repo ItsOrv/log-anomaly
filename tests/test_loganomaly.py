@@ -52,3 +52,4 @@ def test_mining_keeps_frequent_templates_only():
     lines = make_log(50) + ["a one-off line that appears exactly once"]
     index = mine_templates(lines, min_count=5)
 
+    assert index.size >= 1
