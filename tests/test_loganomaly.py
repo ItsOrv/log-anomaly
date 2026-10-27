@@ -58,3 +58,4 @@ def test_mining_keeps_frequent_templates_only():
 
 
 def test_vectorise_shape_and_normalisation():
+    lines = make_log(400)
