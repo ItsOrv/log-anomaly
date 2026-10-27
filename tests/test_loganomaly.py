@@ -56,3 +56,5 @@ def test_mining_keeps_frequent_templates_only():
     assert all(index.counts[t] >= 5 for t in index.templates)
     assert index.position("a one-off line that appears exactly once") == -1
 
+
+def test_vectorise_shape_and_normalisation():
