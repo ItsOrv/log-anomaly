@@ -64,3 +64,4 @@ def test_vectorise_shape_and_normalisation():
 
     assert x.shape[1] == index.size + 1
     # Every line lands in exactly one column, so the row sums to one.
+    np.testing.assert_allclose(x.sum(axis=1), 1.0, atol=1e-5)
