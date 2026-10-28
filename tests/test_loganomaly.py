@@ -61,3 +61,4 @@ def test_vectorise_shape_and_normalisation():
     lines = make_log(400)
     index = mine_templates(lines, min_count=5)
     x = vectorise(lines, index, WindowSpec(size=100, stride=50))
+
