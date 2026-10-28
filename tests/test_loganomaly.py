@@ -62,3 +62,5 @@ def test_vectorise_shape_and_normalisation():
     index = mine_templates(lines, min_count=5)
     x = vectorise(lines, index, WindowSpec(size=100, stride=50))
 
+    assert x.shape[1] == index.size + 1
+    # Every line lands in exactly one column, so the row sums to one.
