@@ -67,3 +67,5 @@ def test_vectorise_shape_and_normalisation():
     np.testing.assert_allclose(x.sum(axis=1), 1.0, atol=1e-5)
 
 
+def test_unknown_column_counts_unseen_templates():
+    lines = make_log(200)
