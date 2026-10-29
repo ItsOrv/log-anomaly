@@ -70,3 +70,5 @@ def test_vectorise_shape_and_normalisation():
 def test_unknown_column_counts_unseen_templates():
     lines = make_log(200)
     index = mine_templates(lines, min_count=5)
+
+    novel = ["kernel: something nobody has ever logged before"] * 100
