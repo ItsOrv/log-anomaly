@@ -73,3 +73,5 @@ def test_unknown_column_counts_unseen_templates():
 
     novel = ["kernel: something nobody has ever logged before"] * 100
     x = vectorise(lines[:100] + novel, index, WindowSpec(size=100, stride=100))
+
+    assert x[0, -1] < 0.2
