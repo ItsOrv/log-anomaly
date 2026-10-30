@@ -75,3 +75,4 @@ def test_unknown_column_counts_unseen_templates():
     x = vectorise(lines[:100] + novel, index, WindowSpec(size=100, stride=100))
 
     assert x[0, -1] < 0.2
+    assert x[-1, -1] > 0.8
