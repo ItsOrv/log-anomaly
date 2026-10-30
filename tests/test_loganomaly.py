@@ -76,3 +76,5 @@ def test_unknown_column_counts_unseen_templates():
 
     assert x[0, -1] < 0.2
     assert x[-1, -1] > 0.8
+
+
