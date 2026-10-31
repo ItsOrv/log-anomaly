@@ -81,3 +81,4 @@ def test_unknown_column_counts_unseen_templates():
 def test_vectorise_rejects_a_short_log():
     index = mine_templates(make_log(100), min_count=5)
     with pytest.raises(ValueError, match="at least"):
+        vectorise(["one line"], index, WindowSpec(size=200, stride=100))
