@@ -78,3 +78,4 @@ def test_unknown_column_counts_unseen_templates():
     assert x[-1, -1] > 0.8
 
 
+def test_vectorise_rejects_a_short_log():
