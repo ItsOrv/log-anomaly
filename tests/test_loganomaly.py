@@ -84,3 +84,4 @@ def test_vectorise_rejects_a_short_log():
         vectorise(["one line"], index, WindowSpec(size=200, stride=100))
 
 
+@pytest.mark.parametrize("field,value", [("size", 1), ("stride", 0)])
