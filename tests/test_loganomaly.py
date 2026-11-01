@@ -88,3 +88,5 @@ def test_vectorise_rejects_a_short_log():
 def test_window_spec_validates(field, value):
     with pytest.raises(ValueError, match=field):
         WindowSpec(**{field: value})
+
+
