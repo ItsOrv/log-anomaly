@@ -87,3 +87,4 @@ def test_vectorise_rejects_a_short_log():
 @pytest.mark.parametrize("field,value", [("size", 1), ("stride", 0)])
 def test_window_spec_validates(field, value):
     with pytest.raises(ValueError, match=field):
+        WindowSpec(**{field: value})
