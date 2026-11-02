@@ -93,3 +93,4 @@ def test_window_spec_validates(field, value):
 def test_injection_lengthens_the_log_and_records_offsets():
     lines = make_log(400)
     result = inject(lines, seed=0, count=3, span=50)
+
