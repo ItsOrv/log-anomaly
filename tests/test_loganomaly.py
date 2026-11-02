@@ -90,3 +90,4 @@ def test_window_spec_validates(field, value):
         WindowSpec(**{field: value})
 
 
+def test_injection_lengthens_the_log_and_records_offsets():
