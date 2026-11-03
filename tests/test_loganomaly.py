@@ -96,3 +96,4 @@ def test_injection_lengthens_the_log_and_records_offsets():
 
     assert result.injections
     assert len(result.lines) >= len(lines)
+    for injection in result.injections:
