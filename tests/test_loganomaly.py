@@ -101,3 +101,4 @@ def test_injection_lengthens_the_log_and_records_offsets():
 
 
 def test_injection_covers_all_three_kinds():
+    result = inject(make_log(600), seed=1, count=6, span=60)
