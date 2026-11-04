@@ -104,3 +104,4 @@ def test_injection_covers_all_three_kinds():
     result = inject(make_log(600), seed=1, count=6, span=60)
     kinds = {injection.kind for injection in result.injections}
     assert kinds == {"novel", "burst", "silence"}
+
