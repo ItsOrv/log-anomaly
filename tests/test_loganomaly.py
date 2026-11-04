@@ -105,3 +105,5 @@ def test_injection_covers_all_three_kinds():
     kinds = {injection.kind for injection in result.injections}
     assert kinds == {"novel", "burst", "silence"}
 
+
+def test_labels_mark_windows_overlapping_an_injection():
