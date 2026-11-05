@@ -107,3 +107,4 @@ def test_injection_covers_all_three_kinds():
 
 
 def test_labels_mark_windows_overlapping_an_injection():
+    result = inject(make_log(400), seed=0, count=3, span=50)
