@@ -111,3 +111,5 @@ def test_labels_mark_windows_overlapping_an_injection():
     labels = label_windows(40, result.injections, window_size=100, stride=100)
 
     assert len(labels) == 40
+    assert sum(labels) > 0
+    assert set(labels) <= {0, 1}
