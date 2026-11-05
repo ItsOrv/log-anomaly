@@ -110,3 +110,4 @@ def test_labels_mark_windows_overlapping_an_injection():
     result = inject(make_log(400), seed=0, count=3, span=50)
     labels = label_windows(40, result.injections, window_size=100, stride=100)
 
+    assert len(labels) == 40
