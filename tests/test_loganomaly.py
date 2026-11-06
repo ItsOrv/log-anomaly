@@ -114,3 +114,5 @@ def test_labels_mark_windows_overlapping_an_injection():
     assert sum(labels) > 0
     assert set(labels) <= {0, 1}
 
+
+def test_autoencoder_output_matches_input_width():
