@@ -117,3 +117,5 @@ def test_labels_mark_windows_overlapping_an_injection():
 
 def test_autoencoder_output_matches_input_width():
     model = build_autoencoder(24, TrainConfig())
+    assert model.output_shape[-1] == 24
+
