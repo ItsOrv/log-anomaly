@@ -123,3 +123,5 @@ def test_autoencoder_output_matches_input_width():
 def test_model_reconstructs_what_it_trained_on_better_than_noise():
     rng = np.random.default_rng(0)
     normal = np.abs(rng.normal(0.1, 0.01, size=(300, 12))).astype(np.float32)
+    model, _ = train(normal, TrainConfig(epochs=30, seed=0))
+
