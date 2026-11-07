@@ -120,3 +120,5 @@ def test_autoencoder_output_matches_input_width():
     assert model.output_shape[-1] == 24
 
 
+def test_model_reconstructs_what_it_trained_on_better_than_noise():
+    rng = np.random.default_rng(0)
