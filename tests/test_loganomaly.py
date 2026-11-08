@@ -129,3 +129,5 @@ def test_model_reconstructs_what_it_trained_on_better_than_noise():
     assert reconstruction_error(model, strange).mean() > reconstruction_error(model, normal).mean()
 
 
+def test_threshold_tracks_the_quantile():
+    errors = np.linspace(0, 1, 1001)
