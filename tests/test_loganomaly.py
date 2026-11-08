@@ -125,3 +125,4 @@ def test_model_reconstructs_what_it_trained_on_better_than_noise():
     normal = np.abs(rng.normal(0.1, 0.01, size=(300, 12))).astype(np.float32)
     model, _ = train(normal, TrainConfig(epochs=30, seed=0))
 
+    strange = np.abs(rng.normal(0.8, 0.05, size=(50, 12))).astype(np.float32)
