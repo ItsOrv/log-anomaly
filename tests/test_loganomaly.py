@@ -131,3 +131,4 @@ def test_model_reconstructs_what_it_trained_on_better_than_noise():
 
 def test_threshold_tracks_the_quantile():
     errors = np.linspace(0, 1, 1001)
+    assert threshold_from_quantile(errors, 0.99) == pytest.approx(0.99, abs=0.01)
