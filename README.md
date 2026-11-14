@@ -7,3 +7,5 @@ I run a box with a few dozen containers on it. Seven days of journald is
 146,282 lines, which is more than anyone reads. The question was whether an
 autoencoder over log-template counts could pick out the windows worth looking
 at.
+
+## What the logs collapse to
