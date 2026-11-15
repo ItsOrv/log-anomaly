@@ -12,3 +12,4 @@ at.
 
 ```
 $ loganomaly templates /var/log/journal.log
+146,282 lines
