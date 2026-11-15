@@ -13,3 +13,5 @@ at.
 ```
 $ loganomaly templates /var/log/journal.log
 146,282 lines
+8,836 distinct templates
+500 kept, covering 92.1% of lines
