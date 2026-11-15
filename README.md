@@ -9,3 +9,4 @@ autoencoder over log-template counts could pick out the windows worth looking
 at.
 
 ## What the logs collapse to
+
