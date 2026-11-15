@@ -10,3 +10,5 @@ at.
 
 ## What the logs collapse to
 
+```
+$ loganomaly templates /var/log/journal.log
