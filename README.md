@@ -16,3 +16,5 @@ $ loganomaly templates /var/log/journal.log
 8,836 distinct templates
 500 kept, covering 92.1% of lines
 
+  29,469  <TS> httpx INFO HTTP Request: POST <URL> "HTTP/<NUM> <NUM> OK"
+  16,362  [UFW BLOCK] IN=enp0s3 OUT= MAC=<MAC> SRC=<IP> DST=<IP> LEN=<NUM> ...
