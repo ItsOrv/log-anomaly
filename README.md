@@ -26,3 +26,4 @@ Masking is not only about grouping. The very first line of that journal
 contained a Telegram bot token inside a URL. Templates keep the shape of a line
 and drop the values, which is what makes it safe to share log statistics at
 all — and why this repo ships no logs.
+
