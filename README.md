@@ -23,3 +23,4 @@ $ loganomaly templates /var/log/journal.log
 ```
 
 Masking is not only about grouping. The very first line of that journal
+contained a Telegram bot token inside a URL. Templates keep the shape of a line
