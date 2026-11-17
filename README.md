@@ -21,3 +21,5 @@ $ loganomaly templates /var/log/journal.log
    8,955  info: guest-ping called
    4,088  pam_unix(cron:session): session opened for user root(uid=<NUM>) ...
 ```
+
+Masking is not only about grouping. The very first line of that journal
