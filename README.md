@@ -30,3 +30,5 @@ all — and why this repo ships no logs.
 ## Evaluation
 
 There is no labelled incident set, so faults are planted and their locations
+recorded. Three kinds, because a detector can catch one and miss the others:
+
