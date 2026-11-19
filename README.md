@@ -38,3 +38,5 @@ recorded. Three kinds, because a detector can catch one and miss the others:
 
 Silence is the one most log detectors miss, because they only look for things
 appearing.
+
+## Results
