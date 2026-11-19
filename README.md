@@ -33,3 +33,5 @@ There is no labelled incident set, so faults are planted and their locations
 recorded. Three kinds, because a detector can catch one and miss the others:
 
 - **novel** — lines that never appear in training, like a new stack trace
+- **burst** — a familiar template firing far more than usual, like a retry storm
+- **silence** — a normally constant template stopping, like a dead heartbeat
