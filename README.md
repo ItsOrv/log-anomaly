@@ -36,3 +36,5 @@ recorded. Three kinds, because a detector can catch one and miss the others:
 - **burst** — a familiar template firing far more than usual, like a retry storm
 - **silence** — a normally constant template stopping, like a dead heartbeat
 
+Silence is the one most log detectors miss, because they only look for things
+appearing.
