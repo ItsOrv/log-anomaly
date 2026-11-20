@@ -40,3 +40,4 @@ Silence is the one most log detectors miss, because they only look for things
 appearing.
 
 ## Results
+
