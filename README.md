@@ -41,3 +41,5 @@ appearing.
 
 ## Results
 
+Fit on the first 60% of the week, score the rest with six planted faults:
+
