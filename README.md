@@ -44,3 +44,5 @@ appearing.
 Fit on the first 60% of the week, score the rest with six planted faults:
 
 ```
+loganomaly evaluate journal.log --seed 0
+```
