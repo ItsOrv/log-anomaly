@@ -49,3 +49,4 @@ loganomaly evaluate journal.log --seed 0
 
 | | average precision | ROC-AUC |
 |---|---|---|
+| base rate | 0.031 | |
