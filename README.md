@@ -50,3 +50,5 @@ loganomaly evaluate journal.log --seed 0
 | | average precision | ROC-AUC |
 |---|---|---|
 | base rate | 0.031 | |
+| autoencoder | 0.069 | 0.725 |
+| **just "how many lines are new"** | **0.075** | **0.765** |
