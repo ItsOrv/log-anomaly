@@ -53,3 +53,5 @@ loganomaly evaluate journal.log --seed 0
 | autoencoder | 0.069 | 0.725 |
 | **just "how many lines are new"** | **0.075** | **0.765** |
 
+| planted fault | caught |
+|---|---|
