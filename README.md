@@ -55,3 +55,4 @@ loganomaly evaluate journal.log --seed 0
 
 | planted fault | caught |
 |---|---|
+| burst | 2/2 |
