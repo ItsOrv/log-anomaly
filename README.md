@@ -61,3 +61,5 @@ loganomaly evaluate journal.log --seed 0
 
 **The autoencoder does not beat one number.** The last column of the feature
 vector is the share of lines in the window whose template was never seen during
+training. On its own it ranks anomalous windows better than the reconstruction
+error of a model trained on all 417 columns.
