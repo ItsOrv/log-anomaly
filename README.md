@@ -60,3 +60,4 @@ loganomaly evaluate journal.log --seed 0
 | silence | 1/2 |
 
 **The autoencoder does not beat one number.** The last column of the feature
+vector is the share of lines in the window whose template was never seen during
