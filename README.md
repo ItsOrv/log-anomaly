@@ -58,3 +58,5 @@ loganomaly evaluate journal.log --seed 0
 | burst | 2/2 |
 | novel | 1/2 |
 | silence | 1/2 |
+
+**The autoencoder does not beat one number.** The last column of the feature
