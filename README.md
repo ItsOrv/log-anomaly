@@ -64,3 +64,5 @@ vector is the share of lines in the window whose template was never seen during
 training. On its own it ranks anomalous windows better than the reconstruction
 error of a model trained on all 417 columns.
 
+That is worth knowing before deploying anything. A single counter, which needs
+no training, no retraining as logs drift, and no GPU, is the thing to ship. The
