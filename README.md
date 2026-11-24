@@ -66,3 +66,4 @@ error of a model trained on all 417 columns.
 
 That is worth knowing before deploying anything. A single counter, which needs
 no training, no retraining as logs drift, and no GPU, is the thing to ship. The
+autoencoder is the part to delete.
