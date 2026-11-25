@@ -72,3 +72,4 @@ The detector is weak in absolute terms either way: ROC-AUC 0.765 with an average
 precision of 0.075 against a 0.031 base rate is a ranking signal, not an alarm.
 
 ## The threshold does not transfer
+
