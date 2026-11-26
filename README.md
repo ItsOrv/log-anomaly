@@ -76,3 +76,5 @@ precision of 0.075 against a 0.031 base rate is a ranking signal, not an alarm.
 Taking the 99th percentile of reconstruction error on the training period and
 applying it to the scoring period flags 15.6% of clean windows. The traffic mix
 three days later is simply different — a deploy, a quieter weekend — and an
+absolute threshold learned on one period does not survive the next.
+
