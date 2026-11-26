@@ -78,3 +78,5 @@ applying it to the scoring period flags 15.6% of clean windows. The traffic mix
 three days later is simply different — a deploy, a quieter weekend — and an
 absolute threshold learned on one period does not survive the next.
 
+If this were deployed, it would have to be rank-based: review the top N windows
+per day, not everything above a fixed line.
