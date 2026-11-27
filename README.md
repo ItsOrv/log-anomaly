@@ -84,3 +84,5 @@ per day, not everything above a fixed line.
 ## Layout
 
 ```
+src/loganomaly/templates.py  masking and template mining
+src/loganomaly/windows.py    fixed-line windows to count vectors
