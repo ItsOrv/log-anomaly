@@ -80,3 +80,4 @@ absolute threshold learned on one period does not survive the next.
 
 If this were deployed, it would have to be rank-based: review the top N windows
 per day, not everything above a fixed line.
+
