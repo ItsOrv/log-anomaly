@@ -87,3 +87,5 @@ per day, not everything above a fixed line.
 src/loganomaly/templates.py  masking and template mining
 src/loganomaly/windows.py    fixed-line windows to count vectors
 src/loganomaly/model.py      Keras autoencoder, reconstruction error as score
+src/loganomaly/inject.py     planted faults and their labels
+src/loganomaly/cli.py        loganomaly templates | evaluate
