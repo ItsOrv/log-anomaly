@@ -90,3 +90,5 @@ src/loganomaly/model.py      Keras autoencoder, reconstruction error as score
 src/loganomaly/inject.py     planted faults and their labels
 src/loganomaly/cli.py        loganomaly templates | evaluate
 ```
+
+Windows are a fixed number of lines, not a fixed span of time. Log volume swings
