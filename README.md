@@ -93,3 +93,5 @@ src/loganomaly/cli.py        loganomaly templates | evaluate
 
 Windows are a fixed number of lines, not a fixed span of time. Log volume swings
 by orders of magnitude between a quiet night and a deploy, and time windows make
+the model spend its capacity learning that instead of learning which events go
+together.
