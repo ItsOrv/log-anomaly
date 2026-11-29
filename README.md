@@ -96,3 +96,5 @@ by orders of magnitude between a quiet night and a deploy, and time windows make
 the model spend its capacity learning that instead of learning which events go
 together.
 
+## Running it
+
