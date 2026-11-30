@@ -98,3 +98,5 @@ together.
 
 ## Running it
 
+```bash
+pip install -e ".[dev]"
