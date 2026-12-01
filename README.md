@@ -107,3 +107,5 @@ loganomaly evaluate journal.log
 
 pytest
 ```
+
+Point it at any line-oriented log. 18 tests cover the masks (including that a
