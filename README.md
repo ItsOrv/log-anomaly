@@ -106,3 +106,4 @@ loganomaly templates journal.log
 loganomaly evaluate journal.log
 
 pytest
+```
