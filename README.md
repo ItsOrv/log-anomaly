@@ -104,3 +104,5 @@ pip install -e ".[dev]"
 journalctl --since "7 days ago" -o cat > journal.log
 loganomaly templates journal.log
 loganomaly evaluate journal.log
+
+pytest
