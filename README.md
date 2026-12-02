@@ -110,3 +110,5 @@ pytest
 
 Point it at any line-oriented log. 18 tests cover the masks (including that a
 bot token does not survive one), window normalisation, the unknown-template
+column, injection labelling, and that the autoencoder reconstructs what it
+trained on better than what it did not.
